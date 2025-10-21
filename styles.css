@@ -1,0 +1,75 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+.item {
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+    border: 1px solid #388E3C;
+    text-align: center;
+    font-size: 1.2em;
+}
+
+/* Implementación de CSS Grid  */
+.contenedor-grid {
+    display: grid; /* Activa el modo Grid */
+    
+    /* Define 3 columnas: 100px, 2 fracciones, 1 fracción */
+    grid-template-columns: 100px 2fr 1fr;
+    
+    /* Define 4 filas con alturas específicas */
+    grid-template-rows: 80px auto 150px 80px; 
+    
+    /* Espacio entre filas y columnas */
+    gap: 10px;
+    
+    max-width: 900px;
+    margin: 20px auto; /* Centrar el contenedor */
+}
+
+/* Posicionamiento y expansión de ítems específicos */
+
+/* 1. Header: Ocupa las 3 columnas */
+.item-1 { 
+    background-color: #007bff;
+    grid-column: 1 / span 3; /* Empieza en la línea 1 y se expande por 3 columnas */
+}
+
+/* 2. Menú: En la columna 1, en la fila 2 */
+.item-2 { 
+    background-color: #ffc107;
+    grid-column: 1; 
+    grid-row: 2;
+}
+
+/* 3. Contenido Principal: Ocupa las columnas 2 y 3, en la fila 2 */
+.item-3 { 
+    background-color: #dc3545;
+    grid-column: 2 / span 2; /* Empieza en la línea 2, abarca 2 columnas */
+    grid-row: 2;
+}
+
+/* 4. Sidebar: En la columna 1, en la fila 3 */
+.item-4 { 
+    background-color: #17a2b8;
+    grid-column: 1;
+    grid-row: 3;
+}
+
+/* 5. Contenido Adicional: Ocupa las columnas 2 y 3, en la fila 3 */
+.item-5 { 
+    background-color: green;
+    grid-column: 2 / span 2;
+    grid-row: 3;
+}
+
+/* 6. Footer: Ocupa las 3 columnas, en la fila 4 */
+.item-6 { 
+    background-color: #6c757d;
+    grid-column: 1 / span 3;
+    grid-row: 4;
+}
